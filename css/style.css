@@ -580,11 +580,11 @@ tr.row-cancelled td{ opacity:.5; text-decoration: line-through; }
   text-align:center;
   padding: var(--space-6) 0;
   color: var(--ink-soft);
-  font-size:14px;
+  font-size:12px;
 }
 .footer-credit{
   display:flex; align-items:center; justify-content:center; gap:4px;
-  margin:0 0 4px; font-size:8px; color: var(--ink-soft);
+  margin:0 0 4px; font-size:12px; color: var(--ink-soft);
 }
 .footer-linkedin{
   display:inline-flex; align-items:center; justify-content:center;
